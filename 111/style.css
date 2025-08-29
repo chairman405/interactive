@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+section {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.counter {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.faq-answer {
+  display: none;
+  margin-left: 10px;
+  color: gray;
+}
+
+.faq-question {
+  cursor: pointer;
+  color: blue;
+}
+
+.error {
+  color: red;
+  font-size: 0.9em;
+}
+
+#formSuccess {
+  color: green;
+  font-weight: bold;
+}
